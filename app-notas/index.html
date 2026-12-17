@@ -2,14 +2,21 @@
 <html lang="es">
 <head>
  <meta charset="UTF-8">
- <title>notas</title>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Mis notas</title>
  <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
- <h3>APP DE NOTAS</h3>
- <input id="nota" placeholder="nota">
- <button id="add">+</button>
+ <main class="tarjeta">
+ <h1>Mis notas</h1>
+ <form id="formulario">
+ <label for="nota">Escribe una nota</label>
+ <input id="nota" type="text" autocomplete="off">
+ <button type="submit" id="agregar" class="boton-principal" disabled>Agregar nota</button>
+ </form>
+ <p id="mensaje" class="mensaje" role="status"></p>
  <ul id="lista"></ul>
+ </main>
  <script src="app.js"></script>
 </body>
 </html>

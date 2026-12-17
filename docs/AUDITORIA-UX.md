@@ -7,8 +7,8 @@ Página publicada: https://lenin-usuriaga.github.io/taller-ux/app-notas/
 
 | Antes | Después |
 |---|---|
-| **78** | **XX** |
-| ![Lighthouse antes](img/antes.png) | ![Lighthouse después](img/lighthouse-despues.png) |
+| **78** | **100** |
+| ![Lighthouse antes](img/antes.png) | ![Lighthouse después](img/despues.png) |
 
 ## Auditoría con las cinco heurísticas de Nielsen
 
